@@ -1,0 +1,54 @@
+src/
+│
+├── domain/
+│   ├── pessoa/
+│   │   ├── Pessoa.java          (classe abstrata)
+│   │   ├── Cliente.java
+│   │   └── Funcionario.java
+│   │       └── Gerente.java
+│   │
+│   ├── conta/
+│   │   ├── Conta.java           (classe abstrata)
+│   │   ├── ContaCorrente.java
+│   │   ├── ContaPoupanca.java
+│   │   └── ContaInvestimento.java
+│   │
+│   ├── transacao/
+│   │   ├── Transacao.java
+│   │   └── TipoTransacao.java   (enum)
+│   │
+│   ├── enums/
+│   │   └── Status.java          (enum)
+│   │
+│   └── interfaces/
+│       ├── Operavel.java
+│       ├── Tributavel.java
+│       ├── Auditavel.java
+│       ├── Notificavel.java
+│       └── Exportavel.java
+│
+├── service/
+│   ├── ContaService.java        (interface)
+│   ├── ClienteService.java      (interface)
+│   ├── TransacaoService.java    (interface)
+│   └── impl/
+│       ├── ContaServiceImpl.java
+│       ├── ClienteServiceImpl.java
+│       └── TransacaoServiceImpl.java
+│
+├── repository/
+│   ├── ContaRepository.java     (interface)
+│   ├── ClienteRepository.java   (interface)
+│   └── impl/
+│       ├── ContaRepositoryImpl.java
+│       └── ClienteRepositoryImpl.java
+│
+├── exception/
+│   ├── BancoException.java
+│   ├── SaldoInsuficienteException.java
+│   ├── ContaInexistenteException.java
+│   ├── ClienteInexistenteException.java
+│   ├── OperacaoInvalidaException.java
+│   └── TransferenciaNaoPermitidaException.java
+│
+└── Main.java
